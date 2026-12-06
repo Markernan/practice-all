@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: service-buscar-hr
+
+server:
+  port: xxxx
+
+eureka:
+  instance:
+    prefer-ip-address: true
+    lease-renewal-interval-in-seconds: 10
+
+info:
+  app:
+    name: EurekaClient Examen service-buscar-hr
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,beans,loggers,info
+
